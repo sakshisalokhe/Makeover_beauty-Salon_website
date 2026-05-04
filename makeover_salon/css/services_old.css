@@ -1,0 +1,78 @@
+/* General Styling */
+body {
+    background-color: #faf8f9;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Headings */
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #d63384;
+    text-transform: uppercase;
+}
+
+/* Sections */
+.section {
+    padding: 80px 0;
+    transition: all 0.3s ease-in-out;
+}
+
+.section:nth-child(even) {
+    background-color:mistyrose
+}
+
+.section:nth-child(odd) {
+    background-color: #f8f9fa;
+}
+
+/* Images */
+.section img {
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+    height: 400px;
+    width: 400px;
+}
+.section h2{
+   color:#d63384;
+}
+
+.section img:hover {
+    transform: scale(1.05);
+}
+
+.service-box {
+    background-color: #e4cdcd;
+    tab-size: 300px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(172, 116, 116, 0.1);
+    border: 2px solid #ddd;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+    .section {
+        text-align: center;
+    }
+}
+

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Makeover Salon</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.png">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Boxicons & Google Fonts -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <!-- Additional CSS Files -->
+  <link rel="stylesheet" href="css/themify-icons.css">
+  <link rel="stylesheet" href="css/owl.carousel.min.css">
+  <link rel="stylesheet" href="css/jquery.fancybox.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      background: url('images/bg1.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      padding-top: 80px; /* to prevent content being hidden behind fixed header */
+    }
+  </style>
+</head>
+<body>
+  <!-- Header & Navbar -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top py-2">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+          <i class='bx bxs-spa me-2 fs-4'></i> Makeover Beauty Salon
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+                aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-center">
+            <li class="nav-item"><a class="nav-link px-3" href="#banner">Home</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#price-list">Prices</a></li>
+            <li class="nav-item"><a class="nav-link px-3" href="#contact">Contact</a></li>
+          </ul>
+          <div class="d-none d-lg-flex gap-2 ms-lg-3">
+            <a href="login.html" class="btn btn-outline-primary">Login</a>
+            <a href="signup.html" class="btn btn-outline-secondary">Signup</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Banner Section -->
+  <section class="banner" id="banner">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 col-md-9">
+          <div class="banner-content text-white">
+            <span>Beauty Center</span>
+            <h2>Beauty and success starts here.</h2>
+            <p>Your beauty, our responsibility. Enjoy our services now.</p>
+            <a href="appointment.html" class="btn btn-primary">Reserve Now</a>
+          </div>
+        </div>
+        <div class="col-lg-6 d-none d-lg-block">
+          <img src="images/beauty.png" alt="Beauty" class="img-fluid">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about py-5" id="about">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h1 class="fw-bold text-uppercase">Welcome to Our Salon</h1>
+        <p class="text-muted fs-5">Experience Beauty, Elegance, and Confidence</p>
+      </div>
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4">
+          <img src="images/about.jpg" alt="Salon" class="img-fluid rounded shadow">
+        </div>
+        <div class="col-lg-6">
+          <div class="about-description">
+            <p class="lead"><strong>Makeover Beauty Salon</strong> – Where beauty meets perfection.</p>
+            <p>We offer the latest and highest-quality beauty services for you and your family. From stunning makeup transformations to expert hairstyling, our professional team is dedicated to making you look and feel your best.</p>
+            <p class="fw-bold">Why Choose Us?</p>
+            <ul class="list-unstyled">
+              <li><span class="material-icons text-pink">content_cut</span> Expert hairstyling, makeup, and skincare services</li>
+              <li><span class="material-icons text-blue">person</span> Highly trained and innovative beauty professionals</li>
+              <li><span class="material-icons text-green">spa</span> A relaxing and luxurious salon experience</li>
+            </ul>
+            <a href="appointment.html" class="btn btn-primary mt-3">Book Your Appointment</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services py-5" id="services">
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <article class="card service-card shadow p-3">
+            <img src="images/post1.jpeg" alt="Facial Therapy" class="card-img-top">
+            <div class="card-body">
+              <h4 class="card-title"><a href="services.html#facial">Facial Therapy</a></h4>
+              <a href="services.html#facial" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card service-card shadow p-3">
+            <img src="images/post5.jpeg" alt="Hair Cut" class="card-img-top">
+            <div class="card-body">
+              <h4 class="card-title"><a href="services.html#haircut">Hair Cut</a></h4>
+              <a href="services.html#haircut" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card service-card shadow p-3">
+            <img src="images/post6.jpeg" alt="Makeup" class="card-img-top">
+            <div class="card-body">
+              <h4 class="card-title"><a href="services.html#makeup">Makeup</a></h4>
+              <a href="services.html#makeup" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card service-card shadow p-3">
+            <img src="images/post2.jpeg" alt="Waxing" class="card-img-top">
+            <div class="card-body">
+              <h4 class="card-title"><a href="services.html#waxing">Waxing</a></h4>
+              <a href="services.html#waxing" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card service-card shadow p-3">
+            <img src="images/post7.jpeg" alt="Manicure & Pedicure" class="card-img-top">
+            <div class="card-body">
+              <h4 class="card-title"><a href="services.html#manipedi">Manicure & Pedicure</a></h4>
+              <a href="services.html#manipedi" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card service-card shadow p-3">
+            <img src="images/post4.jpeg" alt="Hair Styling" class="card-img-top">
+            <div class="card-body">
+              <h4 class="card-title"><a href="services.html#hairstyling">Hair Styling</a></h4>
+              <a href="services.html#hairstyling" class="btn btn-outline-primary">Read More</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price List Section -->
+  <section class="price-list py-5" id="price-list">
+    <div class="container">
+      <h2 class="text-center mb-3">Beauty Salon Price List</h2>
+      <p class="text-center lead mb-4">Discover our range of beauty services and their prices.</p>
+      <div class="table-responsive">
+        <table class="table table-bordered text-center">
+          <thead class="table-light">
+            <tr>
+              <th>Service</th>
+              <th>Price</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Facial Therapy</td>
+              <td>₹ 200 - 3000</td>
+              <td><a href="services.html#facial" class="btn btn-light btn-sm">View Details</a></td>
+            </tr>
+            <tr>
+              <td>Haircut</td>
+              <td>Starting from ₹ 150</td>
+              <td><a href="services.html#haircut" class="btn btn-light btn-sm">View Details</a></td>
+            </tr>
+            <tr>
+              <td>Makeup</td>
+              <td>Starting from ₹ 1000</td>
+              <td><a href="services.html#makeup" class="btn btn-light btn-sm">View Details</a></td>
+            </tr>
+            <tr>
+              <td>Hair Styling</td>
+              <td>Starting from ₹ 500</td>
+              <td><a href="services.html#hairstyling" class="btn btn-light btn-sm">View Details</a></td>
+            </tr>
+            <tr>
+              <td>Manicure & Pedicure</td>
+              <td>₹ 1000</td>
+              <td><a href="services.html#manipedi" class="btn btn-light btn-sm">View Details</a></td>
+            </tr>
+            <tr>
+              <td>Waxing</td>
+              <td>Starting from ₹ 150</td>
+              <td><a href="services.html#waxing" class="btn btn-light btn-sm">View Details</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer bg-dark text-light py-4" id="contact">
+    <div class="container text-center">
+      <a href="index.html" class="d-inline-block mb-2">
+        <img src="images/beauty.png" alt="Logo" class="img-fluid" style="max-width: 100px;">
+      </a>
+      <nav class="mb-2">
+        <a href="#banner" class="text-light me-3">Home</a>
+        <a href="#about" class="text-light me-3">About</a>
+        <a href="#services" class="text-light me-3">Service</a>
+        <a href="#price-list" class="text-light me-3">Prices</a>
+        <a href="#contact" class="text-light">Contact</a>
+      </nav>
+      <div class="mb-2">
+        <a href="#" class="text-light me-2"><i class="ti-facebook"></i></a>
+        <a href="#" class="text-light me-2"><i class="ti-twitter-alt"></i></a>
+        <a href="#" class="text-light me-2"><i class="ti-google"></i></a>
+        <a href="#" class="text-light"><i class="ti-instagram"></i></a>
+      </div>
+      <p class="mb-0">&copy; COPYRIGHT 2025 ALL RIGHTS RESERVED.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
